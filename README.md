@@ -6,8 +6,12 @@
   <a href="https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html" target="_blank">
     <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-LIVE-black?style=for-the-badge&logo=google-chrome&logoColor=FFD700"/>
   </a>
-  <img src="https://img.shields.io/badge/UNIVERSITY-KASETSART-green?style=for-the-badge&logo=kakaotalk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LOCATION-THAILAND-red?style=for-the-badge&logo=google-maps&logoColor=white"/>
+  <a href="https://www.facebook.com/micieloa" target="_blank">
+    <img src="https://img.shields.io/badge/FACEBOOK-CONTACT-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/p_pla00/" target="_blank">
+    <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">
