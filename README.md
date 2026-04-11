@@ -32,19 +32,19 @@
 
 <table border="0">
   <tr>
-    <td width="50%">
-      <h3>🛒 E-COMMERCE</h3>
+    <td width="50%" valign="top">
+      <h3>⚽ FOOTBALL SHOP PRO</h3>
       <b>Digital Commerce Solution</b><br>
       <i>ระบบขายของออนไลน์และจัดการสต็อกระดับพรีเมียม</i><br>
       <ul>
-        <li>✅ Stock Management แบบ Real-time</li>
-        <li>✅ ระบบตรวจสอบหลักฐานชำระเงิน</li>
-        <li>✅ Master Dashboard สำหรับ Admin</li>
+        <li>✅ Stock Management & Real-time Update</li>
+        <li>✅ ระบบตรวจสอบ Slip และอนุมัติออเดอร์</li>
+        <li>✅ Advanced Sales Analytics & Dashboard</li>
       </ul>
-      <p><b>Stack:</b> PHP, MySQL, JavaScript</p>
-      <a href="https://youtu.be/M1C2MCiPv8I">▶️ Watch Showcase</a>
+      <p><b>Stack:</b> PHP 8 (PDO), MySQL, Bootstrap 5</p>
+      <a href="https://youtu.be/M1C2MCiPv8I">▶️ Watch Showcase</a> | <a href="https://footballshop.lovestoblog.com/?i=1">🔗 Live Demo</a>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>⚡ TASKFLOW</h3>
       <b>Next-Gen Productivity Platform</b><br>
       <i>ระบบจัดการงานสไตล์ Glassmorphism</i><br>
@@ -58,7 +58,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>💎 ELEV8</h3>
       <b>Premium Fitness Experience</b><br>
       <i>ระบบบริหารจัดการฟิตเนสระดับ High-end</i><br>
@@ -70,7 +70,7 @@
       <p><b>Stack:</b> PHP, MySQL, CSS Gold</p>
       <a href="https://fitnessfree.lovestoblog.com/pages/login.php">🔗 Live Demo</a>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>🏥 HBMS</h3>
       <b>Healthcare Solution</b><br>
       <i>ระบบจองเตียงสำหรับ รพ.กุมภวาปี</i><br>
@@ -84,7 +84,6 @@
     </td>
   </tr>
 </table>
-
 ---
 
 ## 📊 My Analytics & Activity
