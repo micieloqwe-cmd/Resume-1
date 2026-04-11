@@ -45,8 +45,7 @@
 
 ## 📊 Project Statistics & GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=micieloqwe-cmd&show_icons=true&theme=tokyonight&count_private=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=micieloqwe-cmd&layout=compact&theme=tokyonight" width="48%"/>
+  <img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/5b58b040-6b11-452a-bc08-3b19e8a85a7a" />
 </p>
 
 ---
