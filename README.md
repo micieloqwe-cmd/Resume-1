@@ -26,10 +26,15 @@
 
 ## 🔥 Featured Ecosystems (โปรเจกต์เด่น)
 
+### 🛒 [E-COMMERCE](https://github.com/micieloqwe-cmd) — Digital Commerce Solution
+**The Complete Shopping Experience** | ระบบขายของออนไลน์และจัดการสต็อกระดับพรีเมียม
+* **Highlight:** ระบบจัดการสต็อกแบบ Real-time, ระบบตรวจสอบหลักฐานชำระเงิน, และ Master Dashboard สำหรับ Admin
+* **Stack:** PHP, MySQL, JavaScript
+* **Video:** [Watch Showcase](https://youtu.be/M1C2MCiPv8I)
+
 ### ⚡ [TASKFLOW](https://tododevtasks.lovestoblog.com/login.php?i=1) — Todo Ecosystem
-**Next-Gen Productivity Platform** | ระบบจัดการงานแบบ Full-stack
-* **Highlight:** ระบบ API (AJAX) แบบ Real-time, Dashboard กราฟ Chart.js 4 และระบบความปลอดภัย CSRF
-* **Design:** Modern Dark Glassmorphism
+**Next-Gen Productivity Platform** | ระบบจัดการงานแบบ Full-stack สไตล์ Glassmorphism
+* **Highlight:** ระบบ API (AJAX) แบบ Real-time, Dashboard กราฟ Chart.js 4 และระบบความปลอดภัยระดับสูง
 * **Stack:** PHP, MySQL, Vanilla JS
 
 ### 💎 [ELEV8](https://fitnessfree.lovestoblog.com/pages/login.php) — Fitness Management
@@ -43,22 +48,18 @@
 
 ---
 
-## 📊 Project Statistics & GitHub Activity
+## 📊 My GitHub Statistics
 <p align="center">
-  <img width="1918" height="970" alt="image" src="https://github.com/user-attachments/assets/5b58b040-6b11-452a-bc08-3b19e8a85a7a" />
+  <img src="https://github-readme-stats.vercel.app/api?username=micieloqwe-cmd&show_icons=true&theme=tokyonight&count_private=true" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=micieloqwe-cmd&layout=compact&theme=tokyonight" width="48%"/>
 </p>
-
----
-
-## 📂 Recent Repository Activity
-* 🛒 **E-Commerce System:** [Shop & Admin Management](https://github.com/micieloqwe-cmd)
-* 📋 **TaskFlow Repo:** [Modern Todo App](https://github.com/micieloqwe-cmd)
 
 ---
 
 ## 📫 Let's Connect
 * **Education:** Computer Science, Kasetsart University (KU)
-* **Portfolio:** [Visit My Resume Website](https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html)
+* **Portfolio:** [Peeraphong Resume](https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html)
+* **Focus:** Web Development & User Experience Design
 * **Open for:** Internship / Junior Developer / Freelance Projects
 
 ---
