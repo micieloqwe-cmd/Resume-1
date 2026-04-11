@@ -42,7 +42,7 @@
         <li>✅ Advanced Sales Analytics & Dashboard</li>
       </ul>
       <p><b>Stack:</b> PHP 8 (PDO), MySQL, Bootstrap 5</p>
-      <a href="https://youtu.be/M1C2MCiPv8I">▶️ Watch Showcase</a> | <a href="https://footballshop.lovestoblog.com/?i=1">🔗 Live Demo</a>
+      <a <a href="https://footballshop.lovestoblog.com/?i=1">🔗 Live Demo</a>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ TASKFLOW</h3>
