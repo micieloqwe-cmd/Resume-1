@@ -75,12 +75,12 @@
       <b>Healthcare Solution</b><br>
       <i>ระบบจองเตียงสำหรับ รพ.กุมภวาปี</i><br>
       <ul>
-        <li>✅ ระบบตรวจสอบหมายเลข HN</li>
+        <li>✅ ระบบตรวจสอบหมายเลข HN (Hospital Number)</li>
         <li>✅ Real-time Bed Status Management</li>
-        <li>✅ ระบบสิทธิ์เข้าถึง Admin/Staff</li>
+        <li>✅ ระบบสิทธิ์เข้าถึงแบ่งตาม Role (Admin/Staff)</li>
       </ul>
       <p><b>Stack:</b> PHP, MySQL (Relational DB)</p>
-      <a href="[https://github.com/micieloqwe-cmd](https://github.com/micieloqwe-cmd/SpecialRoomBackup)">📂 View Repo</a>
+      <a href="https://github.com/micieloqwe-cmd/SpecialRoomBackup">📂 View Repo</a>
     </td>
   </tr>
 </table>
