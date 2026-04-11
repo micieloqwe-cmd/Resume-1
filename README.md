@@ -1,6 +1,6 @@
 # 🚀 Hi, I'm Peeraphong Tepprasit (Pla)
 > **Full-Stack Developer | UI/UX Enthusiast | Product Architect**
-> "Turning complex problems into elegant digital solutions."
+> *"Turning complex problems into elegant digital solutions."*
 
 <p align="center">
   <a href="https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html" target="_blank">
@@ -10,63 +10,101 @@
   <img src="https://img.shields.io/badge/LOCATION-THAILAND-red?style=for-the-badge&logo=google-maps&logoColor=white"/>
 </p>
 
+<p align="center">
+  <img width="95%" alt="Hero Header" src="https://github.com/user-attachments/assets/9bc541aa-1f0f-44b7-bcbd-ed6e23547fc7" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);"/>
+</p>
+
 ---
 
 ## 🛠️ Expertise & Tech Stack
-การผสมผสานระหว่าง Logic ที่แข็งแกร่ง และ Design ที่สวยงาม
+*การผสมผสานระหว่าง Logic ที่แข็งแกร่ง และ Design ที่สวยงาม*
 
-| **Frontend Development** | **Backend & Infrastructure** | **Design & Creativity** |
+| 🌐 **Frontend** | 🐘 **Backend & DB** | 🎨 **Design & Tools** |
 | :--- | :--- | :--- |
-| 🌐 HTML5 / CSS3 / ES6+ | 🐘 PHP 8 (Core / PDO) | 🎨 Figma (UI/UX Design) |
-| 💅 Modern Glassmorphism | 🛢️ MySQL (Relational Design) | 🧊 Blender (3D Modeling) |
-| ⚡ AJAX / JSON API | 🔐 Secure Auth (Bcrypt/CSRF) | 📸 Adobe Photoshop |
-| 📱 Responsive Design | 🛡️ Admin Guard & RBAC | 🐙 Git / Version Control |
+| **Languages:** HTML5, CSS3, ES6+ | **Languages:** PHP 8 (Core / PDO) | **UI/UX:** Figma, Adobe Photoshop |
+| **Frameworks:** Vanilla JS, AJAX | **Database:** MySQL (Relational) | **3D & Creative:** Blender |
+| **Styles:** Modern Glassmorphism | **Security:** Bcrypt, CSRF, RBAC | **Version Control:** Git, GitHub |
+| **Design:** Responsive & Mobile First | **Architecture:** Admin Guard | **DevOps:** Local Server (XAMPP) |
 
 ---
 
 ## 🔥 Featured Ecosystems (โปรเจกต์เด่น)
 
-### 🛒 [E-COMMERCE](https://github.com/micieloqwe-cmd) — Digital Commerce Solution
-**The Complete Shopping Experience** | ระบบขายของออนไลน์และจัดการสต็อกระดับพรีเมียม
-* **Highlight:** ระบบจัดการสต็อกแบบ Real-time, ระบบตรวจสอบหลักฐานชำระเงิน, และ Master Dashboard สำหรับ Admin
-* **Stack:** PHP, MySQL, JavaScript
-* **Video:** [Watch Showcase](https://youtu.be/M1C2MCiPv8I)
-
-### ⚡ [TASKFLOW](https://tododevtasks.lovestoblog.com/login.php?i=1) — Todo Ecosystem
-**Next-Gen Productivity Platform** | ระบบจัดการงานแบบ Full-stack สไตล์ Glassmorphism
-* **Highlight:** ระบบ API (AJAX) แบบ Real-time, Dashboard กราฟ Chart.js 4 และระบบความปลอดภัยระดับสูง
-* **Stack:** PHP, MySQL, Vanilla JS
-
-### 💎 [ELEV8](https://fitnessfree.lovestoblog.com/pages/login.php) — Fitness Management
-**Premium Fitness Experience** | ระบบบริหารจัดการฟิตเนสระดับ High-end
-* **Highlight:** ระบบ Gamification (Badges & EXP), ติดตาม Body Stats และโปรแกรมฝึกซ้อม
-* **Stack:** PHP, MySQL, CSS Premium Gold
-
-### 🏥 [HBMS](https://github.com/micieloqwe-cmd) — Hospital Bed Management
-**Healthcare Solution** | ระบบจองเตียงและห้องพิเศษสำหรับโรงพยาบาลกุมภวาปี
-* **Highlight:** ระบบตรวจสอบหมายเลขผู้ป่วย (HN), จัดการสถานะเตียงแบบ Real-time และระบบสิทธิ์ Admin/Staff
+<table border="0">
+  <tr>
+    <td width="50%">
+      <h3>🛒 E-COMMERCE</h3>
+      <b>Digital Commerce Solution</b><br>
+      <i>ระบบขายของออนไลน์และจัดการสต็อกระดับพรีเมียม</i><br>
+      <ul>
+        <li>✅ Stock Management แบบ Real-time</li>
+        <li>✅ ระบบตรวจสอบหลักฐานชำระเงิน</li>
+        <li>✅ Master Dashboard สำหรับ Admin</li>
+      </ul>
+      <p><b>Stack:</b> PHP, MySQL, JavaScript</p>
+      <a href="https://youtu.be/M1C2MCiPv8I">▶️ Watch Showcase</a>
+    </td>
+    <td width="50%">
+      <h3>⚡ TASKFLOW</h3>
+      <b>Next-Gen Productivity Platform</b><br>
+      <i>ระบบจัดการงานสไตล์ Glassmorphism</i><br>
+      <ul>
+        <li>✅ API (AJAX) แบบ Real-time</li>
+        <li>✅ Dashboard กราฟ Chart.js 4</li>
+        <li>✅ ระบบความปลอดภัยระดับสูง</li>
+      </ul>
+      <p><b>Stack:</b> PHP, MySQL, Vanilla JS</p>
+      <a href="https://tododevtasks.lovestoblog.com/login.php?i=1">🔗 Live Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>💎 ELEV8</h3>
+      <b>Premium Fitness Experience</b><br>
+      <i>ระบบบริหารจัดการฟิตเนสระดับ High-end</i><br>
+      <ul>
+        <li>✅ Gamification (Badges & EXP)</li>
+        <li>✅ ติดตาม Body Stats รายวัน</li>
+        <li>✅ จัดการโปรแกรมฝึกซ้อมอัจฉริยะ</li>
+      </ul>
+      <p><b>Stack:</b> PHP, MySQL, CSS Gold</p>
+      <a href="https://fitnessfree.lovestoblog.com/pages/login.php">🔗 Live Demo</a>
+    </td>
+    <td width="50%">
+      <h3>🏥 HBMS</h3>
+      <b>Healthcare Solution</b><br>
+      <i>ระบบจองเตียงสำหรับ รพ.กุมภวาปี</i><br>
+      <ul>
+        <li>✅ ระบบตรวจสอบหมายเลข HN</li>
+        <li>✅ Real-time Bed Status Management</li>
+        <li>✅ ระบบสิทธิ์เข้าถึง Admin/Staff</li>
+      </ul>
+      <p><b>Stack:</b> PHP, MySQL (Relational DB)</p>
+      <a href="https://github.com/micieloqwe-cmd">📂 View Repo</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 My GitHub Statistics
+## 📊 My Analytics & Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=micieloqwe-cmd&show_icons=true&theme=tokyonight&count_private=true" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=micieloqwe-cmd&layout=compact&theme=tokyonight" width="48%"/>
+  <img width="95%" alt="GitHub Stats" src="https://github.com/user-attachments/assets/ddde34f2-286b-46ce-abc2-26b580a35847" style="border-radius: 12px;"/>
 </p>
 
 ---
 
 ## 📫 Let's Connect
-* **Education:** Computer Science, Kasetsart University (KU)
-* **Portfolio:** [Peeraphong Resume](https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html)
-* **Focus:** Web Development & User Experience Design
-* **Open for:** Internship / Junior Developer / Freelance Projects
+* 🎓 **Education:** Computer Science, Kasetsart University (KU)
+* 💼 **Open for:** **Internship / Junior Developer / Freelance Projects**
+* 🔗 **Full Resume:** [Peeraphong Resume Website](https://micieloqwe-cmd.github.io/Resume-1/Resume/resume/index.html)
+* 🎯 **Focus:** Web Architecture & Full-Stack Development
 
 ---
 
 <div align="center">
   <br>
-  <p style="font-family: 'Segoe UI', sans-serif; font-size: 2em; font-weight: 800; letter-spacing: 0.1em; color: #FFD700; text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);">
+  <p style="font-family: 'Segoe UI', sans-serif; font-size: 2.2em; font-weight: 800; letter-spacing: 0.1em; color: #FFD700; text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);">
     "CRAFTED FOR EXCELLENCE"
   </p>
   <p style="font-size: 1.1em; color: #C0C0C0; font-style: italic;">
